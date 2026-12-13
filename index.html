@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 机场订阅怎么导入？Clash Verge Rev、小火箭、v2rayN、安卓客户端图文步骤与常见报错</title>
+<meta name="description" content="机场订阅导入教程：订阅链接是什么、为什么不能外传，Windows、Mac、iPhone、安卓各用什么客户端、从哪下载、怎么导入订阅，规则、全局、直连模式怎么选，导入失败、节点全部超时、国内网站变慢这些常见问题怎么解决。">
+<meta name="keywords" content="机场订阅导入,Clash订阅,Clash Verge Rev教程,小火箭订阅,Shadowrocket导入订阅,v2rayN订阅,Clash Meta for Android,订阅导入失败">
+<link rel="canonical" href="https://52fanqiang.github.io/dingyue-guide/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://52fanqiang.github.io/dingyue-guide/">
+<meta property="og:title" content="2026 机场订阅怎么导入？Clash Verge Rev、小火箭、v2rayN、安卓客户端图文步骤与常见报错">
+<meta property="og:description" content="订阅链接是什么，四个平台的客户端从哪下、怎么导入，规则模式和全局模式，导入失败和节点超时怎么办。">
+<meta property="og:locale" content="zh_CN">
+<meta name="robots" content="index,follow">
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#1c2430;--muted:#5a6575;--line:#d8dee7;--accent:#0f4c81;--accent-soft:#e6eef7;--ok:#2f7d4f;--bad:#c92a2a}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:16px}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+header{padding:48px 0 30px;border-bottom:3px solid var(--accent)}
+header h1{margin:0 0 12px;font-size:28px;line-height:1.4;letter-spacing:.5px}
+header p{margin:0;color:var(--muted);font-size:15px}
+.status{display:inline-block;margin-top:16px;background:var(--accent-soft);color:var(--accent);border:1px solid #bdd0e6;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600}
+.meta{margin-top:10px;font-size:13px;color:var(--muted)}
+a{color:var(--accent)}
+h2{font-size:21px;margin:44px 0 14px;line-height:1.4}
+h2::before{content:"";display:inline-block;width:10px;height:10px;background:var(--accent);border-radius:2px;margin-right:10px;vertical-align:middle}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:26px 0;font-size:15px}
+.toc ol{margin:6px 0 0;padding-left:20px}
+.toc li{margin:3px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;background:var(--card);display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;min-width:120px}
+th{background:#e8eef5}
+tr.hl td{background:var(--accent-soft);font-weight:600}
+.live{background:var(--card);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:12px 18px;margin:12px 0}
+.live b{color:var(--accent)}
+ol.steps{counter-reset:s;list-style:none;padding-left:0}
+ol.steps li{counter-increment:s;position:relative;padding-left:42px;margin:14px 0}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:28px;font-weight:700;font-size:14px}
+.check{list-style:none;padding-left:0}
+.check li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px 10px 40px;margin:8px 0;position:relative}
+.check li::before{content:"☐";position:absolute;left:14px;top:10px;color:var(--accent);font-size:18px;line-height:1.5}
+.dont li{margin:8px 0}
+.dont li strong{color:var(--bad)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0}
+.note{color:var(--muted);font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer;padding:6px 0}
+details p{margin:4px 0 10px;color:var(--muted)}
+.promo{background:var(--card);border:2px solid var(--accent);border-radius:12px;padding:16px 20px;margin:26px 0 0}
+.promo .tag{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:8px;vertical-align:2px}
+.promo p{margin:8px 0}
+.promo .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:7px 18px;margin:4px 0}
+.promo .note{margin:6px 0 0}
+footer{margin-top:48px;padding:24px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+</style>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "Article",
+"headline": "2026 机场订阅怎么导入？Clash Verge Rev、小火箭、v2rayN、安卓客户端图文步骤与常见报错",
+"inLanguage": "zh-CN",
+"datePublished": "2026-12-13",
+"dateModified": "2026-12-13",
+"author": {
+"@type": "Person",
+"name": "科学上网手册合集"
+},
+"description": "机场订阅导入教程：订阅链接是什么、为什么不能外传，Windows、Mac、iPhone、安卓各用什么客户端、从哪下载、怎么导入订阅，规则、全局、直连模式怎么选，导入失败、节点全部超时、国内网站变慢这些常见问题怎么解决。"
+}
+</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "机场订阅链接导入失败怎么办？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "先检查链接是否复制完整、前后有没有空格；再确认复制的是这个客户端对应格式的链接；如果订阅地址在国内打不开，到机场用户中心找备用订阅地址，或在客户端里选择通过代理更新订阅。"
+}
+},
+{
+"@type": "Question",
+"name": "导入订阅后所有节点都超时是怎么回事？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "先看用户中心里套餐是否到期、流量是否用完；再检查电脑或手机的系统时间是否准确；延迟测试超时不一定不能用，选一个节点实际打开网页试试；学校、公司网络连不上的，换手机流量或换备用连接方式。"
+}
+},
+{
+"@type": "Question",
+"name": "Windows 用 Clash Verge Rev 还是 v2rayN？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "两个都行。新手推荐 Clash Verge Rev，界面直观，规则分流开箱即用；v2rayN 支持的协议和内核更多，适合愿意多折腾一点的人。两者都要从项目的官方 GitHub 发布页下载。"
+}
+},
+{
+"@type": "Question",
+"name": "Mac 打开 Clash 提示「已损坏」怎么办？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "这是开源软件没经过苹果公证导致的。先到「系统设置 → 隐私与安全性」里点「仍要打开」；不行的话，在终端里输入 xattr -cr 加空格，再把应用拖进终端回车。前提是安装包来自官方 GitHub 发布页。"
+}
+},
+{
+"@type": "Question",
+"name": "订阅链接泄露了怎么办？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "马上到机场用户中心重置订阅链接，大多数机场都提供这个功能，重置后旧链接失效，再把新链接重新导入客户端。以后截图求助前先把链接打码。"
+}
+}
+]
+}
+</script>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<h1>2026 机场订阅怎么导入？<br>Clash Verge Rev、小火箭、v2rayN、安卓客户端</h1>
+<p>买了机场，拿到一串订阅链接，下一步卡住的人比想象中多：客户端那么多不知道装哪个，导进去节点全是超时，开了以后国内网站反而变慢。这份手册按平台一步步来，最后把最常见的几个报错一起讲了。</p>
+<div class="meta">最后核实：2026 年 12 月 13 日 · 长期更新 · <a href="https://github.com/52fanqiang/dingyue-guide">GitHub 版</a></div>
+</div>
+</header>
+
+<main class="wrap">
+
+<aside class="promo">
+<p><span class="tag">推广</span><strong>我在用的机场：甲壳虫</strong></p>
+<p>一条订阅链接，Clash、小火箭、v2rayN、sing-box 都能直接导入，用户中心里有 Clash Verge Rev、v2rayN、FlClash、Hiddify 等客户端的分步教程。用邀请码 <strong>F8MVASK3</strong> 注册打 8 折，注册送 1GB 试用；官网写明用了后量子加密，只卖月付，10 元起，支付宝、微信能付。</p>
+<a class="btn" href="https://jkcvpn.com/app/register?code=F8MVASK3" rel="sponsored nofollow">用邀请码注册领试用</a>
+<p class="note">缺点也写在这：只有五个地区，买了不退款，试用只有 1GB。为什么选它，见下文<a href="#mine">我用的订阅</a>。</p>
+</aside>
+
+<nav class="toc">
+<strong>目录</strong>
+<ol>
+<li><a href="#verdict">先说结论</a></li>
+<li><a href="#what">订阅链接是什么</a></li>
+<li><a href="#windows">Windows：Clash Verge Rev 和 v2rayN</a></li>
+<li><a href="#mac">Mac：Clash Verge Rev 或 FlClash</a></li>
+<li><a href="#iphone">iPhone：小火箭（Shadowrocket）</a></li>
+<li><a href="#android">安卓：Clash Meta for Android、FlClash、Hiddify</a></li>
+<li><a href="#mode">规则、全局、直连：模式怎么选</a></li>
+<li><a href="#errors">常见问题：导入失败、节点全部超时、国内网站变慢</a></li>
+<li><a href="#mine">我用的订阅</a></li>
+<li><a href="#faq">常见问题 FAQ</a></li>
+</ol>
+</nav>
+
+<section id="verdict">
+<h2>先说结论</h2>
+<ul>
+<li><strong>订阅链接等于账号密码</strong>，别发到群里、别发给别人，泄露了去机场用户中心重置。</li>
+<li><strong>新手的选择</strong>：电脑用 Clash Verge Rev，iPhone 用小火箭（Shadowrocket），安卓用 Clash Meta for Android 或 FlClash。</li>
+<li><strong>客户端只从项目的官方 GitHub 发布页下载</strong>，搜索结果里的「中文版」「汉化版」「破解版」都别碰。</li>
+<li><strong>日常用规则模式</strong>，国内网站直连、国外走代理；全局模式只在排查问题时临时开。</li>
+</ul>
+</section>
+
+<section id="what">
+<h2>订阅链接是什么</h2>
+<p>买了机场以后，用户中心里会给你一串链接，这就是订阅链接。客户端拿着它去机场的服务器上取一份节点列表，以后机场加了节点、换了地址，客户端点一下「更新订阅」就能拿到新的。</p>
+<p>有两点要知道：</p>
+<ul>
+<li><strong>不同客户端可能要不同格式的链接</strong>：很多机场会分别给 Clash 用的、小火箭和 v2rayN 用的链接，导入前看清楚复制的是哪一个；</li>
+<li><strong>谁拿到链接谁就能用你的流量</strong>，所以它跟密码一样要保管好。截图发给别人帮你看问题之前，先把链接打码。</li>
+</ul>
+</section>
+
+<section id="windows">
+<h2>Windows：Clash Verge Rev 和 v2rayN</h2>
+<p><strong>Clash Verge Rev</strong>（新手推荐）：</p>
+<ol class="steps">
+<li>到项目的 GitHub 发布页下载 Windows 安装包，装好打开；</li>
+<li>左边点「订阅」，把订阅链接粘贴到上面的输入框，点「导入」；</li>
+<li>导入成功后，在订阅卡片上点一下，让它成为当前使用的配置；</li>
+<li>左边点「代理」，选一个节点，平时选不带倍率的就行；</li>
+<li>回到「设置」或首页，打开「系统代理」。浏览器能上外网，就成功了。</li>
+</ol>
+<p>命令行、部分游戏和软件不认系统代理，需要的话在设置里打开「虚拟网卡模式」（也叫 TUN 模式），第一次打开会要求管理员权限或安装服务。</p>
+<p><strong>v2rayN</strong>：同样从项目的 GitHub 发布页下载，打开后在菜单「订阅分组」里找到「订阅分组设置」，添加一条，把链接填进地址栏保存，再点「更新订阅」，节点就会出现在列表里。选中节点后，把底部的系统代理设成自动配置。</p>
+<p class="note">下载地址：<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases" rel="nofollow">Clash Verge Rev 发布页</a> · <a href="https://github.com/2dust/v2rayN/releases" rel="nofollow">v2rayN 发布页</a></p>
+</section>
+
+<section id="mac">
+<h2>Mac：Clash Verge Rev 或 FlClash</h2>
+<p>Mac 上同样推荐 Clash Verge Rev，导入步骤和 Windows 一样；也可以用 FlClash，界面更简单。</p>
+<p>Mac 最常见的问题是打开时提示「已损坏，无法打开」或「无法验证开发者」，这是因为这类开源软件没有经过苹果公证，不代表真的坏了：</p>
+<ul>
+<li>先试：打开「系统设置 → 隐私与安全性」，往下翻能看到刚才被拦的软件，点「仍要打开」；</li>
+<li>还不行：打开「终端」，输入 <code>xattr -cr </code> 加一个空格，再把「应用程序」文件夹里的这个软件拖进终端窗口，回车，然后重新打开。</li>
+</ul>
+<p>前提是安装包确实是从官方 GitHub 发布页下的，来路不明的包别这么操作。</p>
+<p class="note">下载地址：<a href="https://github.com/chen08209/FlClash/releases" rel="nofollow">FlClash 发布页</a></p>
+</section>
+
+<section id="iphone">
+<h2>iPhone：小火箭（Shadowrocket）</h2>
+<p>小火箭在国区 App Store 搜不到，要用外区 Apple ID 登录 App Store 购买，是付费软件。<strong>别用网上的「共享 Apple ID」</strong>，有被锁机勒索的风险。外区账号怎么弄，可以参考这份 <a href="https://chinesevpn.github.io/iphone-vpn-china/#appleid">iPhone 手册</a>。</p>
+<ol class="steps">
+<li>在机场用户中心复制订阅链接（选小火箭用的那个）；</li>
+<li>打开小火箭，它一般会自动识别剪贴板里的链接，提示是否添加，点添加即可；</li>
+<li>没有自动弹出的话，点右上角的「+」，类型选「Subscribe」，把链接粘贴到网址一栏，点「完成」；</li>
+<li>回到首页，在节点列表里选一个节点，打开最上面的开关，第一次会提示添加 VPN 配置，选允许；</li>
+<li>首页的「全局路由」选「配置」，就是按规则分流，国内网站直连。</li>
+</ol>
+</section>
+
+<section id="android">
+<h2>安卓：Clash Meta for Android、FlClash、Hiddify</h2>
+<p>安卓的客户端选择最多，新手从下面任意一个开始：</p>
+<ul>
+<li><strong>Clash Meta for Android</strong>：打开后进「配置」，点「新配置」，选「URL」，把订阅链接粘贴进去保存，回到配置列表选中它，再回首页点启动；</li>
+<li><strong>FlClash</strong>：界面更新、更简洁，在「配置」里添加订阅链接，导入后在首页开启；</li>
+<li><strong>Hiddify</strong>：支持的订阅格式多，添加订阅后一键连接，适合不想研究配置的人。</li>
+</ul>
+<p>第一次连接会弹出「连接请求」，问是否允许建立 VPN，点确定。国产手机记得给客户端打开自启动、把省电策略设成不限制，不然锁屏一会儿就断。安装包只从项目的 GitHub 发布页下。</p>
+<p class="note">下载地址：<a href="https://github.com/MetaCubeX/ClashMetaForAndroid/releases" rel="nofollow">Clash Meta for Android 发布页</a> · <a href="https://github.com/chen08209/FlClash/releases" rel="nofollow">FlClash 发布页</a> · <a href="https://github.com/hiddify/hiddify-app/releases" rel="nofollow">Hiddify 发布页</a></p>
+</section>
+
+<section id="mode">
+<h2>规则、全局、直连：模式怎么选</h2>
+<table>
+<thead><tr><th>模式</th><th>意思</th><th>什么时候用</th></tr></thead>
+<tbody>
+<tr><td>规则（Rule，小火箭里叫「配置」）</td><td>按规则分流：国内网站直连，国外网站走代理</td><td>日常一直用这个</td></tr>
+<tr><td>全局（Global）</td><td>所有流量都走代理，国内网站也绕出去</td><td>某个国外网站打不开，临时切过来排查</td></tr>
+<tr><td>直连（Direct）</td><td>所有流量都不走代理</td><td>临时不想用代理时</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="errors">
+<h2>常见问题：导入失败、节点全部超时、国内网站变慢</h2>
+<p><strong>导入失败</strong>，按顺序查：</p>
+<ul>
+<li>链接有没有复制完整，前后有没有多出空格；</li>
+<li>复制的是不是这个客户端对应格式的链接，Clash 系的客户端要用 Clash 格式；</li>
+<li>订阅地址本身是不是被墙了：有的机场订阅域名在国内打不开，客户端更新订阅会失败。可以在机场用户中心找备用订阅地址，或者在客户端里选「通过代理更新订阅」。</li>
+</ul>
+<p><strong>导入成功，但节点全部超时</strong>：</p>
+<ul>
+<li>先去用户中心看一眼：套餐是不是到期了，流量是不是用完了；</li>
+<li>看系统时间是不是准的，时间差太多会导致所有节点都连不上；</li>
+<li>延迟测试显示超时，不一定真不能用，选一个节点打开网页试试；</li>
+<li>在学校、公司的网络上连不上，换手机流量试；同一节点有「备用」连接方式的，换备用试。</li>
+</ul>
+<p><strong>开了以后国内网站变慢</strong>：多半是开成了全局模式，切回规则模式。</p>
+<p><strong>订阅链接不小心发出去了</strong>：马上去机场用户中心重置订阅链接，大多数机场都有这个按钮，重置后旧链接失效，再把新链接重新导入一次。</p>
+</section>
+
+<section id="mine">
+<h2>我用的订阅</h2>
+<div class="box">
+<p>我现在用的是<a href="https://jkcvpn.com/app/register?code=F8MVASK3" rel="sponsored nofollow">甲壳虫</a>的订阅，邀请码 <strong>F8MVASK3</strong>，注册打 8 折。从导入这件事上说，它省心的地方是：不用装它家的 App，Clash、小火箭、v2rayN、sing-box 都能直接导入；用户中心里有 Clash Verge Rev、v2rayN、FlClash、Clash Party、Hiddify、Clash Mi 这些客户端的分步教程，Mac 提示「已损坏」怎么办也写了；节点名字里倍率、备用、住宅 IP 标得很清楚，不用猜。</p>
+<p>其他方面：只卖月付，10 元起；香港、美国、日本、新加坡、德国五个地区；官网写明用了后量子加密；支付宝、微信付款，注册送 1GB 试用。缺点照写：地区只有五个，买了不退款，试用只有 1GB。</p>
+</div>
+</section>
+
+<section id="faq">
+<h2>常见问题 FAQ</h2>
+<details><summary>机场订阅链接导入失败怎么办？</summary><p>先检查链接是否复制完整、前后有没有空格；再确认复制的是这个客户端对应格式的链接；如果订阅地址在国内打不开，到机场用户中心找备用订阅地址，或在客户端里选择通过代理更新订阅。</p></details>
+<details><summary>导入订阅后所有节点都超时是怎么回事？</summary><p>先看用户中心里套餐是否到期、流量是否用完；再检查电脑或手机的系统时间是否准确；延迟测试超时不一定不能用，选一个节点实际打开网页试试；学校、公司网络连不上的，换手机流量或换备用连接方式。</p></details>
+<details><summary>Windows 用 Clash Verge Rev 还是 v2rayN？</summary><p>两个都行。新手推荐 Clash Verge Rev，界面直观，规则分流开箱即用；v2rayN 支持的协议和内核更多，适合愿意多折腾一点的人。两者都要从项目的官方 GitHub 发布页下载。</p></details>
+<details><summary>Mac 打开 Clash 提示「已损坏」怎么办？</summary><p>这是开源软件没经过苹果公证导致的。先到「系统设置 → 隐私与安全性」里点「仍要打开」；不行的话，在终端里输入 xattr -cr 加空格，再把应用拖进终端回车。前提是安装包来自官方 GitHub 发布页。</p></details>
+<details><summary>订阅链接泄露了怎么办？</summary><p>马上到机场用户中心重置订阅链接，大多数机场都提供这个功能，重置后旧链接失效，再把新链接重新导入客户端。以后截图求助前先把链接打码。</p></details>
+</section>
+
+</main>
+
+<footer class="wrap">
+<p>客户端更新快，菜单名字和位置会变，本手册会跟着改。发现和你手上的版本对不上，欢迎到 <a href="https://github.com/52fanqiang/dingyue-guide">GitHub 仓库</a>提 Issue，写上客户端和版本号。</p>
+<p>相关手册：<a href="https://52fanqiang.github.io/jichang-guide/">机场怎么选</a> · <a href="https://52fanqiang.github.io/jichang-paolu/">机场跑路记录</a></p>
+<p><a href="https://52fanqiang.github.io/">← 回到机场手册合集</a></p>
+<p style="opacity:.8">*文中含推广链接，导入方法对任何一家机场的订阅都适用。</p>
+</footer>
+
+</body>
+</html>
